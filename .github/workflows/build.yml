@@ -7,8 +7,8 @@ on:
       # (1) Only rebuild when the package list changes, not on every push.
       - "satis.json"
   schedule:
-    # Rebuild daily at 06:00 UTC so newly-tagged packages appear automatically.
-    - cron: '0 6 * * *'
+    # Rebuild weekly on Monday at 06:00 UTC so newly-tagged packages appear automatically.
+    - cron: "0 6 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -21,7 +21,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          fetch-depth: 0   # full history so `git diff HEAD^ HEAD` works on push
+          fetch-depth: 0 # full history so `git diff HEAD^ HEAD` works on push
 
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
