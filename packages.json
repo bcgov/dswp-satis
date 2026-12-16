@@ -1,0 +1,15 @@
+{
+    "packages": [],
+    "includes": {
+        "include/all$590cefb0c844d97da87be8251b50c22fb889971d.json": {
+            "sha1": "590cefb0c844d97da87be8251b50c22fb889971d"
+        }
+    },
+    "metadata-url": "/dswp-satis/p2/%package%.json",
+    "available-packages": [
+        "bcgov-plugin/bcgov-emergency-info",
+        "bcgov-theme/bcgov-wordpress-block-theme",
+        "bcgov-theme/design-system-wordpress-child-theme-emergency-info",
+        "bcgov/wordpress-utils"
+    ]
+}

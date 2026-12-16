@@ -1,0 +1,426 @@
+{
+    "packages": {
+        "bcgov-theme/design-system-wordpress-child-theme-emergency-info": [
+            {
+                "name": "bcgov-theme/design-system-wordpress-child-theme-emergency-info",
+                "version": "v1.5.0",
+                "version_normalized": "1.5.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info.git",
+                    "reference": "df1816a13ea8b35e29dd16369d0cb98ea4837ad6"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-theme/design-system-wordpress-child-theme-emergency-info/bcgov-theme-design-system-wordpress-child-theme-emergency-info-df1816a13ea8b35e29dd16369d0cb98ea4837ad6-zip-7f187f.zip",
+                    "reference": "df1816a13ea8b35e29dd16369d0cb98ea4837ad6",
+                    "shasum": "1c3ac007954c7e3f89cc6d1effa570cf1f0f04f3"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-utils": "2.7.0"
+                },
+                "time": "2026-04-29T15:14:26+00:00",
+                "type": "wordpress-theme",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\DesignSystem\\": [
+                            "src",
+                            "inc"
+                        ]
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\DesignSystem\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "scan-wp-patterns": [
+                        "@php vendor/bin/scan-wp-patterns.php"
+                    ],
+                    "test-setup": [
+                        "bash vendor/bcgov/wordpress-utils/bin/install-wp-tests.sh wordpress_test root 'rootpassword' 0.0.0.0 latest"
+                    ],
+                    "production": [
+                        "composer validate",
+                        "composer phpcs"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcs-allow-todo": [
+                        "vendor/bin/phpcs -ps --standard=./vendor/bcgov/wordpress-utils/wordpress.xml  --exclude=Generic.Commenting.Todo --colors ./"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "vendor/bin/phpunit --configuration vendor/bcgov/wordpress-utils/phpunit.xml.dist"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "license": [
+                    "Apache-2.0"
+                ],
+                "description": "Emergency info child theme",
+                "support": {
+                    "source": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info/tree/v1.5.0",
+                    "issues": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            },
+            {
+                "name": "bcgov-theme/design-system-wordpress-child-theme-emergency-info",
+                "version": "v1.6.0",
+                "version_normalized": "1.6.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info.git",
+                    "reference": "56e6156c304381c15d5d6e341164cb8729df0bf8"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-theme/design-system-wordpress-child-theme-emergency-info/bcgov-theme-design-system-wordpress-child-theme-emergency-info-56e6156c304381c15d5d6e341164cb8729df0bf8-zip-ef3f6f.zip",
+                    "reference": "56e6156c304381c15d5d6e341164cb8729df0bf8",
+                    "shasum": "98a6a5387004a5bf750d0776c0ae157e5f03940f"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-utils": "2.7.0"
+                },
+                "time": "2026-07-08T16:06:25+00:00",
+                "type": "wordpress-theme",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\DesignSystem\\": [
+                            "src",
+                            "inc"
+                        ]
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\DesignSystem\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "scan-wp-patterns": [
+                        "@php vendor/bin/scan-wp-patterns.php"
+                    ],
+                    "test-setup": [
+                        "bash vendor/bcgov/wordpress-utils/bin/install-wp-tests.sh wordpress_test root 'rootpassword' 0.0.0.0 latest"
+                    ],
+                    "production": [
+                        "composer validate",
+                        "composer phpcs"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcs-allow-todo": [
+                        "vendor/bin/phpcs -ps --standard=./vendor/bcgov/wordpress-utils/wordpress.xml  --exclude=Generic.Commenting.Todo --colors ./"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "vendor/bin/phpunit --configuration vendor/bcgov/wordpress-utils/phpunit.xml.dist"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "license": [
+                    "Apache-2.0"
+                ],
+                "description": "Emergency info child theme",
+                "support": {
+                    "source": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info/tree/v1.6.0",
+                    "issues": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            },
+            {
+                "name": "bcgov-theme/design-system-wordpress-child-theme-emergency-info",
+                "version": "v1.6.1",
+                "version_normalized": "1.6.1.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info.git",
+                    "reference": "b79e76757e952062a279703795a5d83ff48b89a1"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-theme/design-system-wordpress-child-theme-emergency-info/bcgov-theme-design-system-wordpress-child-theme-emergency-info-b79e76757e952062a279703795a5d83ff48b89a1-zip-847a2e.zip",
+                    "reference": "b79e76757e952062a279703795a5d83ff48b89a1",
+                    "shasum": "7a63dd21b264fc9da990a189f73f2eb2949a8f1c"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-utils": "2.7.0"
+                },
+                "time": "2026-07-24T17:59:34+00:00",
+                "type": "wordpress-theme",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\DesignSystem\\": [
+                            "src",
+                            "inc"
+                        ]
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\DesignSystem\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "scan-wp-patterns": [
+                        "@php vendor/bin/scan-wp-patterns.php"
+                    ],
+                    "test-setup": [
+                        "bash vendor/bcgov/wordpress-utils/bin/install-wp-tests.sh wordpress_test root 'rootpassword' 0.0.0.0 latest"
+                    ],
+                    "production": [
+                        "composer validate",
+                        "composer phpcs"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcs-allow-todo": [
+                        "vendor/bin/phpcs -ps --standard=./vendor/bcgov/wordpress-utils/wordpress.xml  --exclude=Generic.Commenting.Todo --colors ./"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "vendor/bin/phpunit --configuration vendor/bcgov/wordpress-utils/phpunit.xml.dist"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "license": [
+                    "Apache-2.0"
+                ],
+                "description": "Emergency info child theme",
+                "support": {
+                    "source": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info/tree/v1.6.1",
+                    "issues": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            },
+            {
+                "name": "bcgov-theme/design-system-wordpress-child-theme-emergency-info",
+                "version": "v1.6.2",
+                "version_normalized": "1.6.2.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info.git",
+                    "reference": "8a30fac0cba18bb246029c32557d16d348752eb0"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-theme/design-system-wordpress-child-theme-emergency-info/bcgov-theme-design-system-wordpress-child-theme-emergency-info-8a30fac0cba18bb246029c32557d16d348752eb0-zip-c01a07.zip",
+                    "reference": "8a30fac0cba18bb246029c32557d16d348752eb0",
+                    "shasum": "406a8546844386ba63256c195cb2720fd083e2b5"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-utils": "2.7.0"
+                },
+                "time": "2026-07-28T16:52:45+00:00",
+                "type": "wordpress-theme",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\DesignSystem\\": [
+                            "src",
+                            "inc"
+                        ]
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\DesignSystem\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "scan-wp-patterns": [
+                        "@php vendor/bin/scan-wp-patterns.php"
+                    ],
+                    "test-setup": [
+                        "bash vendor/bcgov/wordpress-utils/bin/install-wp-tests.sh wordpress_test root 'rootpassword' 0.0.0.0 latest"
+                    ],
+                    "production": [
+                        "composer validate",
+                        "composer phpcs"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcs-allow-todo": [
+                        "vendor/bin/phpcs -ps --standard=./vendor/bcgov/wordpress-utils/wordpress.xml  --exclude=Generic.Commenting.Todo --colors ./"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "vendor/bin/phpunit --configuration vendor/bcgov/wordpress-utils/phpunit.xml.dist"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "license": [
+                    "Apache-2.0"
+                ],
+                "description": "Emergency info child theme",
+                "support": {
+                    "source": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info/tree/v1.6.2",
+                    "issues": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            },
+            {
+                "name": "bcgov-theme/design-system-wordpress-child-theme-emergency-info",
+                "version": "v1.6.3",
+                "version_normalized": "1.6.3.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info.git",
+                    "reference": "0128660e9bb4894ab7943540d59534c22c5a03f5"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-theme/design-system-wordpress-child-theme-emergency-info/bcgov-theme-design-system-wordpress-child-theme-emergency-info-0128660e9bb4894ab7943540d59534c22c5a03f5-zip-6c6e3f.zip",
+                    "reference": "0128660e9bb4894ab7943540d59534c22c5a03f5",
+                    "shasum": "4e19217155c3296948df7ef2b0f32eedfc1b1f7f"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-utils": "2.7.0"
+                },
+                "time": "2026-11-24T22:45:27+00:00",
+                "type": "wordpress-theme",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\DesignSystem\\": [
+                            "src",
+                            "inc"
+                        ]
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\DesignSystem\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "scan-wp-patterns": [
+                        "@php vendor/bin/scan-wp-patterns.php"
+                    ],
+                    "test-setup": [
+                        "bash vendor/bcgov/wordpress-utils/bin/install-wp-tests.sh wordpress_test root 'rootpassword' 0.0.0.0 latest"
+                    ],
+                    "production": [
+                        "composer validate",
+                        "composer phpcs"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcs-allow-todo": [
+                        "vendor/bin/phpcs -ps --standard=./vendor/bcgov/wordpress-utils/wordpress.xml  --exclude=Generic.Commenting.Todo --colors ./"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "vendor/bin/phpunit --configuration vendor/bcgov/wordpress-utils/phpunit.xml.dist"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "license": [
+                    "Apache-2.0"
+                ],
+                "description": "Emergency info child theme",
+                "support": {
+                    "source": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info/tree/v1.6.3",
+                    "issues": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info/issues"
+                },
+                "published-time": "2026-11-26T06:03:35+00:00"
+            },
+            {
+                "name": "bcgov-theme/design-system-wordpress-child-theme-emergency-info",
+                "version": "v1.6.4",
+                "version_normalized": "1.6.4.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info.git",
+                    "reference": "6bd07438394ea1acc1196c435509ce0814e787fd"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-theme/design-system-wordpress-child-theme-emergency-info/bcgov-theme-design-system-wordpress-child-theme-emergency-info-6bd07438394ea1acc1196c435509ce0814e787fd-zip-a4308c.zip",
+                    "reference": "6bd07438394ea1acc1196c435509ce0814e787fd",
+                    "shasum": "6e7d876531352a5f165f32bc9200fa77644c02bf"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-utils": "2.7.0"
+                },
+                "time": "2026-12-09T23:17:47+00:00",
+                "type": "wordpress-theme",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\DesignSystem\\": [
+                            "src",
+                            "inc"
+                        ]
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\DesignSystem\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "scan-wp-patterns": [
+                        "@php vendor/bin/scan-wp-patterns.php"
+                    ],
+                    "test-setup": [
+                        "bash vendor/bcgov/wordpress-utils/bin/install-wp-tests.sh wordpress_test root 'rootpassword' 0.0.0.0 latest"
+                    ],
+                    "production": [
+                        "composer validate",
+                        "composer phpcs"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcs-allow-todo": [
+                        "vendor/bin/phpcs -ps --standard=./vendor/bcgov/wordpress-utils/wordpress.xml  --exclude=Generic.Commenting.Todo --colors ./"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "vendor/bin/phpunit --configuration vendor/bcgov/wordpress-utils/phpunit.xml.dist"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "license": [
+                    "Apache-2.0"
+                ],
+                "description": "Emergency info child theme",
+                "support": {
+                    "source": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info/tree/v1.6.4",
+                    "issues": "https://github.com/bcgov/design-system-wordpress-child-theme-emergency-info/issues"
+                },
+                "published-time": "2026-12-16T03:55:50+00:00"
+            }
+        ]
+    }
+}

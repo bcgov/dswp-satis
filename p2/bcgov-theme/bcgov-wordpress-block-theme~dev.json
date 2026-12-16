@@ -1,0 +1,72 @@
+{
+    "packages": {
+        "bcgov-theme/bcgov-wordpress-block-theme": [
+            {
+                "name": "bcgov-theme/bcgov-wordpress-block-theme",
+                "version": "dev-main",
+                "version_normalized": "dev-main",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/bcgov-wordpress-block-theme.git",
+                    "reference": "a932a661f506b21e57485a6e7cc89ce2a4730780"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-theme/bcgov-wordpress-block-theme/bcgov-theme-bcgov-wordpress-block-theme-a932a661f506b21e57485a6e7cc89ce2a4730780-zip-8857ca.zip",
+                    "reference": "a932a661f506b21e57485a6e7cc89ce2a4730780",
+                    "shasum": "24fa97d6df27876a31e6ea0c0485a50bb922bca9"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-utils": "2.8.0"
+                },
+                "time": "2026-10-28T22:35:20+00:00",
+                "default-branch": true,
+                "type": "wordpress-theme",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\Block\\": [
+                            "src",
+                            "inc"
+                        ]
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\Block\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "production": [
+                        "composer validate",
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "checklist": [
+                        "composer validate",
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "Bcgov\\Script\\Tests::phpunit"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "license": [
+                    "Apache-2.0"
+                ],
+                "description": "Block Theme for BC Gov",
+                "support": {
+                    "source": "https://github.com/bcgov/bcgov-wordpress-block-theme/tree/v1.20.0",
+                    "issues": "https://github.com/bcgov/bcgov-wordpress-block-theme/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            }
+        ]
+    }
+}

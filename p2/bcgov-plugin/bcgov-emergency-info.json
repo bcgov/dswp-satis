@@ -1,0 +1,356 @@
+{
+    "packages": {
+        "bcgov-plugin/bcgov-emergency-info": [
+            {
+                "name": "bcgov-plugin/bcgov-emergency-info",
+                "version": "1.4.0",
+                "version_normalized": "1.4.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/bcgov-emergency-info.git",
+                    "reference": "36ccb75f8be4d30cb2db407a4092640d3eb59292"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-plugin/bcgov-emergency-info/bcgov-plugin-bcgov-emergency-info-36ccb75f8be4d30cb2db407a4092640d3eb59292-zip-b9eec7.zip",
+                    "reference": "36ccb75f8be4d30cb2db407a4092640d3eb59292",
+                    "shasum": "a40668789c247e400965aa01fb93ae841b8103c0"
+                },
+                "require": {
+                    "composer/installers": "^1.0"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-common": "@dev",
+                    "bcgov/wordpress-utils": "@dev"
+                },
+                "time": "2025-01-24T23:25:52+00:00",
+                "type": "wordpress-plugin",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\EmergencyInfo\\": "src/Bcgov/EmergencyInfo/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\EmergencyInfo\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "setup": [
+                        "npm ci",
+                        "@build"
+                    ],
+                    "build": [
+                        "npm run build"
+                    ],
+                    "production": [
+                        "npm run format",
+                        "npm run build",
+                        "@checklist"
+                    ],
+                    "checklist": [
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "Bcgov\\Script\\Tests::phpunit"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "description": "Plugin for Emergency Info BC.",
+                "support": {
+                    "source": "https://github.com/bcgov/bcgov-emergency-info/tree/1.4.0",
+                    "issues": "https://github.com/bcgov/bcgov-emergency-info/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            },
+            {
+                "name": "bcgov-plugin/bcgov-emergency-info",
+                "version": "1.5.0",
+                "version_normalized": "1.5.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/bcgov-emergency-info.git",
+                    "reference": "fe6444e0a1032a4ae7c002478728adf7f204d6c6"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-plugin/bcgov-emergency-info/bcgov-plugin-bcgov-emergency-info-fe6444e0a1032a4ae7c002478728adf7f204d6c6-zip-2ac1d1.zip",
+                    "reference": "fe6444e0a1032a4ae7c002478728adf7f204d6c6",
+                    "shasum": "4d206bb686f065efb3185da2dd2a9550fe0b4391"
+                },
+                "require": {
+                    "composer/installers": "^1.0"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-common": "@dev",
+                    "bcgov/wordpress-utils": "@dev"
+                },
+                "time": "2025-03-05T23:44:39+00:00",
+                "type": "wordpress-plugin",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\EmergencyInfo\\": "src/Bcgov/EmergencyInfo/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\EmergencyInfo\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "setup": [
+                        "npm ci",
+                        "@build"
+                    ],
+                    "build": [
+                        "npm run build"
+                    ],
+                    "production": [
+                        "npm run format",
+                        "npm run build",
+                        "@checklist"
+                    ],
+                    "checklist": [
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "Bcgov\\Script\\Tests::phpunit"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "description": "Plugin for Emergency Info BC.",
+                "support": {
+                    "source": "https://github.com/bcgov/bcgov-emergency-info/tree/1.5.0",
+                    "issues": "https://github.com/bcgov/bcgov-emergency-info/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            },
+            {
+                "name": "bcgov-plugin/bcgov-emergency-info",
+                "version": "1.5.1",
+                "version_normalized": "1.5.1.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/bcgov-emergency-info.git",
+                    "reference": "4f3783df83b94fe9d498edcdef22658e468c082e"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-plugin/bcgov-emergency-info/bcgov-plugin-bcgov-emergency-info-4f3783df83b94fe9d498edcdef22658e468c082e-zip-669522.zip",
+                    "reference": "4f3783df83b94fe9d498edcdef22658e468c082e",
+                    "shasum": "24b15c9c6b6037ae66bd8e3ee6aacca5e59f58d9"
+                },
+                "require": {
+                    "composer/installers": "^1.0"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-common": "@dev",
+                    "bcgov/wordpress-utils": "@dev"
+                },
+                "time": "2025-06-10T16:27:46+00:00",
+                "type": "wordpress-plugin",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\EmergencyInfo\\": "src/Bcgov/EmergencyInfo/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\EmergencyInfo\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "setup": [
+                        "npm ci",
+                        "@build"
+                    ],
+                    "build": [
+                        "npm run build"
+                    ],
+                    "production": [
+                        "npm run format",
+                        "npm run build",
+                        "@checklist"
+                    ],
+                    "checklist": [
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "Bcgov\\Script\\Tests::phpunit"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "description": "Plugin for Emergency Info BC.",
+                "support": {
+                    "source": "https://github.com/bcgov/bcgov-emergency-info/tree/1.5.1",
+                    "issues": "https://github.com/bcgov/bcgov-emergency-info/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            },
+            {
+                "name": "bcgov-plugin/bcgov-emergency-info",
+                "version": "1.6.0",
+                "version_normalized": "1.6.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/bcgov-emergency-info.git",
+                    "reference": "2e59da356b1d59924ee1f89a65c6f167c31a88ba"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-plugin/bcgov-emergency-info/bcgov-plugin-bcgov-emergency-info-2e59da356b1d59924ee1f89a65c6f167c31a88ba-zip-be333b.zip",
+                    "reference": "2e59da356b1d59924ee1f89a65c6f167c31a88ba",
+                    "shasum": "8674efd3c67eb2f8cb89cf0f3aeb967718d8a56b"
+                },
+                "require": {
+                    "composer/installers": "^1.0"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-common": "@dev",
+                    "bcgov/wordpress-utils": "@dev"
+                },
+                "time": "2025-06-24T22:16:22+00:00",
+                "type": "wordpress-plugin",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\EmergencyInfo\\": "src/Bcgov/EmergencyInfo/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\EmergencyInfo\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "setup": [
+                        "npm ci",
+                        "@build"
+                    ],
+                    "build": [
+                        "npm run build"
+                    ],
+                    "production": [
+                        "npm run format",
+                        "npm run build",
+                        "@checklist"
+                    ],
+                    "checklist": [
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "Bcgov\\Script\\Tests::phpunit"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "description": "Plugin for Emergency Info BC.",
+                "support": {
+                    "source": "https://github.com/bcgov/bcgov-emergency-info/tree/1.6.0",
+                    "issues": "https://github.com/bcgov/bcgov-emergency-info/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            },
+            {
+                "name": "bcgov-plugin/bcgov-emergency-info",
+                "version": "1.7.0",
+                "version_normalized": "1.7.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/bcgov-emergency-info.git",
+                    "reference": "8f4bef9a07aa5ce6677fe8c3afab3d3ddf7faff5"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-plugin/bcgov-emergency-info/bcgov-plugin-bcgov-emergency-info-8f4bef9a07aa5ce6677fe8c3afab3d3ddf7faff5-zip-4c0241.zip",
+                    "reference": "8f4bef9a07aa5ce6677fe8c3afab3d3ddf7faff5",
+                    "shasum": "58fd77c923a61139bb6e6b689aa4279423df8edd"
+                },
+                "require": {
+                    "composer/installers": "^1.0"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-common": "@dev",
+                    "bcgov/wordpress-utils": "@dev"
+                },
+                "time": "2025-08-11T22:25:47+00:00",
+                "type": "wordpress-plugin",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\EmergencyInfo\\": "src/Bcgov/EmergencyInfo/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\EmergencyInfo\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "setup": [
+                        "npm ci",
+                        "@build"
+                    ],
+                    "build": [
+                        "npm run build"
+                    ],
+                    "production": [
+                        "npm run format",
+                        "npm run build",
+                        "@checklist"
+                    ],
+                    "checklist": [
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "Bcgov\\Script\\Tests::phpunit"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "description": "Plugin for Emergency Info BC.",
+                "support": {
+                    "source": "https://github.com/bcgov/bcgov-emergency-info/tree/1.7.0",
+                    "issues": "https://github.com/bcgov/bcgov-emergency-info/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            }
+        ]
+    }
+}

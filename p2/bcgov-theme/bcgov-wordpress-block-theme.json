@@ -1,0 +1,331 @@
+{
+    "packages": {
+        "bcgov-theme/bcgov-wordpress-block-theme": [
+            {
+                "name": "bcgov-theme/bcgov-wordpress-block-theme",
+                "version": "1.16.0",
+                "version_normalized": "1.16.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/bcgov-wordpress-block-theme.git",
+                    "reference": "d1839480f09c655bca285fe05bb5a6e5f4a21af4"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-theme/bcgov-wordpress-block-theme/bcgov-theme-bcgov-wordpress-block-theme-d1839480f09c655bca285fe05bb5a6e5f4a21af4-zip-5c0301.zip",
+                    "reference": "d1839480f09c655bca285fe05bb5a6e5f4a21af4",
+                    "shasum": "0464ced154cc98d45ea8850a75e9f80c7c696d46"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-utils": "2.7.0"
+                },
+                "time": "2025-07-29T21:07:01+00:00",
+                "type": "wordpress-theme",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\Block\\": [
+                            "src",
+                            "inc"
+                        ]
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\Block\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "production": [
+                        "composer validate",
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "checklist": [
+                        "composer validate",
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "Bcgov\\Script\\Tests::phpunit"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "license": [
+                    "Apache-2.0"
+                ],
+                "description": "Block Theme for BC Gov",
+                "support": {
+                    "source": "https://github.com/bcgov/bcgov-wordpress-block-theme/tree/1.16.0",
+                    "issues": "https://github.com/bcgov/bcgov-wordpress-block-theme/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            },
+            {
+                "name": "bcgov-theme/bcgov-wordpress-block-theme",
+                "version": "1.17.0",
+                "version_normalized": "1.17.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/bcgov-wordpress-block-theme.git",
+                    "reference": "b363b0c14f62da40388eb3ccb35941878b8cd808"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-theme/bcgov-wordpress-block-theme/bcgov-theme-bcgov-wordpress-block-theme-b363b0c14f62da40388eb3ccb35941878b8cd808-zip-b71ec1.zip",
+                    "reference": "b363b0c14f62da40388eb3ccb35941878b8cd808",
+                    "shasum": "3375f3324cd39866fcea7945e7297f097a756efd"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-utils": "2.7.0"
+                },
+                "time": "2025-08-18T20:33:25+00:00",
+                "type": "wordpress-theme",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\Block\\": [
+                            "src",
+                            "inc"
+                        ]
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\Block\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "production": [
+                        "composer validate",
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "checklist": [
+                        "composer validate",
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "Bcgov\\Script\\Tests::phpunit"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "license": [
+                    "Apache-2.0"
+                ],
+                "description": "Block Theme for BC Gov",
+                "support": {
+                    "source": "https://github.com/bcgov/bcgov-wordpress-block-theme/tree/1.17.0",
+                    "issues": "https://github.com/bcgov/bcgov-wordpress-block-theme/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            },
+            {
+                "name": "bcgov-theme/bcgov-wordpress-block-theme",
+                "version": "1.18.0",
+                "version_normalized": "1.18.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/bcgov-wordpress-block-theme.git",
+                    "reference": "40cacbcc9828f651a061deea6044653f9613adac"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-theme/bcgov-wordpress-block-theme/bcgov-theme-bcgov-wordpress-block-theme-40cacbcc9828f651a061deea6044653f9613adac-zip-0b876f.zip",
+                    "reference": "40cacbcc9828f651a061deea6044653f9613adac",
+                    "shasum": "39089946727093cb2b1da69f0c919bf8488af452"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-utils": "2.8.0"
+                },
+                "time": "2025-11-05T16:41:50+00:00",
+                "type": "wordpress-theme",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\Block\\": [
+                            "src",
+                            "inc"
+                        ]
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\Block\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "production": [
+                        "composer validate",
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "checklist": [
+                        "composer validate",
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "Bcgov\\Script\\Tests::phpunit"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "license": [
+                    "Apache-2.0"
+                ],
+                "description": "Block Theme for BC Gov",
+                "support": {
+                    "source": "https://github.com/bcgov/bcgov-wordpress-block-theme/tree/1.18.0",
+                    "issues": "https://github.com/bcgov/bcgov-wordpress-block-theme/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            },
+            {
+                "name": "bcgov-theme/bcgov-wordpress-block-theme",
+                "version": "v1.19.0",
+                "version_normalized": "1.19.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/bcgov-wordpress-block-theme.git",
+                    "reference": "3003bf22db2c1e77201cfd51003f6e229a559b1d"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-theme/bcgov-wordpress-block-theme/bcgov-theme-bcgov-wordpress-block-theme-3003bf22db2c1e77201cfd51003f6e229a559b1d-zip-052cae.zip",
+                    "reference": "3003bf22db2c1e77201cfd51003f6e229a559b1d",
+                    "shasum": "65367463dcb5e98c197d5dfeddd861df1b73a816"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-utils": "2.8.0"
+                },
+                "time": "2026-07-27T18:17:44+00:00",
+                "type": "wordpress-theme",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\Block\\": [
+                            "src",
+                            "inc"
+                        ]
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\Block\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "production": [
+                        "composer validate",
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "checklist": [
+                        "composer validate",
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "Bcgov\\Script\\Tests::phpunit"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "license": [
+                    "Apache-2.0"
+                ],
+                "description": "Block Theme for BC Gov",
+                "support": {
+                    "source": "https://github.com/bcgov/bcgov-wordpress-block-theme/tree/v1.19.0",
+                    "issues": "https://github.com/bcgov/bcgov-wordpress-block-theme/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            },
+            {
+                "name": "bcgov-theme/bcgov-wordpress-block-theme",
+                "version": "v1.20.0",
+                "version_normalized": "1.20.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/bcgov/bcgov-wordpress-block-theme.git",
+                    "reference": "a932a661f506b21e57485a6e7cc89ce2a4730780"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://bcgov.github.io/dswp-satis//dist/bcgov-theme/bcgov-wordpress-block-theme/bcgov-theme-bcgov-wordpress-block-theme-a932a661f506b21e57485a6e7cc89ce2a4730780-zip-8857ca.zip",
+                    "reference": "a932a661f506b21e57485a6e7cc89ce2a4730780",
+                    "shasum": "24fa97d6df27876a31e6ea0c0485a50bb922bca9"
+                },
+                "require-dev": {
+                    "bcgov/wordpress-utils": "2.8.0"
+                },
+                "time": "2026-10-28T22:35:20+00:00",
+                "type": "wordpress-theme",
+                "autoload": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\Block\\": [
+                            "src",
+                            "inc"
+                        ]
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Bcgov\\Theme\\Block\\Tests\\": "Tests/"
+                    }
+                },
+                "scripts": {
+                    "production": [
+                        "composer validate",
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "checklist": [
+                        "composer validate",
+                        "Bcgov\\Script\\Checklists::postProductionChecks"
+                    ],
+                    "phpcs": [
+                        "Bcgov\\Script\\Standards::phpcs"
+                    ],
+                    "phpcbf": [
+                        "Bcgov\\Script\\Standards::phpcbf"
+                    ],
+                    "test": [
+                        "Bcgov\\Script\\Tests::phpunit"
+                    ],
+                    "coverage": [
+                        "./vendor/bin/phpunit --coverage-html ./coverage/php/"
+                    ]
+                },
+                "license": [
+                    "Apache-2.0"
+                ],
+                "description": "Block Theme for BC Gov",
+                "support": {
+                    "source": "https://github.com/bcgov/bcgov-wordpress-block-theme/tree/v1.20.0",
+                    "issues": "https://github.com/bcgov/bcgov-wordpress-block-theme/issues"
+                },
+                "published-time": "2026-11-19T05:22:26+00:00"
+            }
+        ]
+    }
+}
