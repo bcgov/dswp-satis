@@ -22,6 +22,11 @@
     },
     { "type": "vcs", "url": "https://github.com/bcgov/wordpress-utils.git" }
   ],
-  "require-all": true,
+  "require": {
+    "bcgov-plugin/bcgov-emergency-info": ">=1.4.0",
+    "bcgov-theme/bcgov-wordpress-block-theme": ">=v1.16.0",
+    "bcgov-theme/design-system-wordpress-child-theme-emergency-info": ">=v1.5.0",
+    "bcgov/wordpress-utils": ">=2.6.0"
+  },
   "output-dir": "docs/"
 }
